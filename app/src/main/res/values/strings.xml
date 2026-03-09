@@ -1,0 +1,43 @@
+<resources>
+    <string name="app_name">Smart Appointment Booking</string>
+    <string name="welcome_splash">Welcome to the Appointment Booking App</string>
+    <string name="main_welcome">Welcome to Smart Booking</string>
+    <string name="main_description">Easily book your appointments with just a few clicks. Fast, reliable, and convenient.</string>
+    <string name="btn_book_appointment">Book Appointment</string>
+
+    <!-- Book Appointment Screen -->
+    <string name="hint_full_name">Full Name</string>
+    <string name="hint_phone">Phone Number</string>
+    <string name="hint_email">Email Address</string>
+    <string name="label_select_date">Select Date</string>
+    <string name="label_select_time">Select Time</string>
+    <string name="label_gender">Gender</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="label_terms">I accept the Terms and Conditions</string>
+    <string name="btn_confirm">Confirm Booking</string>
+
+    <string-array name="appointment_types">
+        <item>Doctor Consultation</item>
+        <item>Dentist Appointment</item>
+        <item>Eye Specialist</item>
+        <item>Skin Specialist</item>
+        <item>General Checkup</item>
+    </string-array>
+
+    <!-- Confirmation Screen -->
+    <string name="title_confirmation">Appointment Confirmation</string>
+    <string name="label_summary_name">Name: %1$s</string>
+    <string name="label_summary_phone">Phone: %1$s</string>
+    <string name="label_summary_email">Email: %1$s</string>
+    <string name="label_summary_type">Type: %1$s</string>
+    <string name="label_summary_date">Date: %1$s</string>
+    <string name="label_summary_time">Time: %1$s</string>
+    <string name="label_summary_gender">Gender: %1$s</string>
+
+    <!-- Validation messages -->
+    <string name="error_name_empty">Name cannot be empty</string>
+    <string name="error_phone_empty">Phone cannot be empty</string>
+    <string name="error_email_empty">Email cannot be empty</string>
+    <string name="error_terms_required">Please accept terms and conditions</string>
+</resources>
